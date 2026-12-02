@@ -1,3 +1,7 @@
+---
+icon: router
+---
+
 # A1 Dispositivos reales - con IA :-(
 
 ### Análisis técnico de dispositivos físicos de red HP 1810-24 v2 · J9801A
