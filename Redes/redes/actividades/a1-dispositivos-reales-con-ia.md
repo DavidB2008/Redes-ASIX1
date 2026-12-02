@@ -28,7 +28,7 @@ Formato Chasis metálico de 1U; rack de 19 pulgadas con soportes, sobremesa o pa
 Estado y antigüedad Desmontado para inspección, sin daños evidentes y sin polvo. Año\
 estimado: 2014, no confirmado. Funcionamiento no comprobado.
 
-#### Indicadores y controles&#xD;<br>
+#### Indicadores y controles&#xD;
 
 **Power**: alimentación. **Fault**: fallo. **Locator**: identificación física. **Link/Act**: enlace y actividad. **Spd**:\
 velocidad del puerto. **Reset**: reinicio. **Clear**: borrado de contraseña según procedimiento del\
@@ -54,7 +54,7 @@ Figura 1. Frontal: 1. LED y controles; 2. RJ45 1–22; 3. RJ45 23–24; 4. SFP 2
 
 Figura 2. Parte posterior desmontada: 1. Identificación; 2. Datos eléctricos; 3. Hueco de la entrada IEC C14.
 
-### 3. Análisis del hardware interno &#xD;<br>
+### 3. Análisis del hardware interno &#xD;
 
 <img src="../../.gitbook/assets/Pasted image 2026-12-02 09.19.14.png" alt="" height="427" width="569">
 
@@ -80,11 +80,7 @@ Figura 2. Parte posterior desmontada: 1. Identificación; 2. Datos eléctricos; 
 
 &#x20;     intercambiable en caliente.
 
-
-
 #### &#x20;    Detalle de la fuente de alimentación&#x20;
-
-&#x20;    &#x20;
 
 <img src="../../.gitbook/assets/Pasted image 2026-12-02 09.22.59.png" alt="" height="560" width="420">
 
