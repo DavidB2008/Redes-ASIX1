@@ -91,7 +91,7 @@ la tensión, las bobinas participan en el filtrado y el adhesivo blanco, probabl
 
 **Seguridad:** No se deben manipular los componentes de la fuente, incluso desconectada, porque los&#x20;condensadores pueden conservar carga peligrosa.
 
-### 4. Análisis técnico y prestaciones&#xD;<br>
+### 4. Análisis técnico y prestaciones&#xD;
 
 | Parámetro       | Información                                                                                                                                                                  |
 | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
