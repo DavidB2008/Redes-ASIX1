@@ -1,8 +1,6 @@
 # A1 Dispositivos reales - con IA :-(
 
-### Análisis técnico de dispositivos físicos de red
-
-#### HP 1810-24 v2 · J9801A
+### Análisis técnico de dispositivos físicos de red HP 1810-24 v2 · J9801A
 
 Inspección física y estudio documental del switch. Hemos separado los datos observados de las\
 especificaciones del fabricante y de las funciones que no hemos comprobado en\
